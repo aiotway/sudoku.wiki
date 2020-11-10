@@ -1,5 +1,6 @@
 Welcome to the sudoku wiki!
-Requirement
+
+# **Requirement**
 In Pycharm, add to Python interceptor:
 * TensorFlow
 * Keras
@@ -7,6 +8,8 @@ In Pycharm, add to Python interceptor:
 * h5py ( build model)
 * opencv
 * numpy
+
+# **Content**
 
 1. Open cv to detect and extract sudoku object form video stream: (Reference to murtazahassan 's project) For sudoku solver
 Preprocessing by apply many filters to get the frame with the best features and then find the big contour (sudoku)

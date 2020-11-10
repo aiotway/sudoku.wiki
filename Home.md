@@ -22,7 +22,7 @@ Use model.predict to classify sudoku's digit images into classes. We get an arra
 Data sets: http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/
 
 Source code: [digit classification](https://github.com/murtazahassan/Digits-Classification)
-* Data augmentation with imagedatagenerator (keras)
+* Data augmentation with imagedatagenerator (keras). Increasing data set examples by customizing images
 
 3.Apply Algorithm to solve sudoku
 * The Algorithm base on Constraint Propagation algorithm and Search algorithm to solve the sudoku problem. It is faster than the backtrack algorithm due to apply constraint and then search by priority.

@@ -11,7 +11,7 @@ Preprocessing by apply many filters to get the frame with the best features and 
 Use model.predict to classify sudoku's digit images into classes. We get an array of digits and results.
 Data sets: http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/
 
-[digit classification](https://github.com/murtazahassan/Digits-Classification)
+Source code: [digit classification](https://github.com/murtazahassan/Digits-Classification)
 * Data augmentation with imagedatagenerator (keras)
 
 3.Apply Algorithm to solve sudoku

@@ -1,14 +1,18 @@
 Welcome to the sudoku wiki!
 
-1. Open cv to detect and extract sudoku object form video stream: (Reference to murtazahassan 's project) For sudoku solver
-Apply many filters to get the frame with the best features and then find the big contour (sudoku)
 
+1. Open cv to detect and extract sudoku object form video stream: (Reference to murtazahassan 's project) For sudoku solver
+Preprocessing by apply many filters to get the frame with the best features and then find the big contour (sudoku)
+* Grayscale
+* Gaussian blur
+* HSV
 
 2.Using digit classification: apply CNN with TensorFlow and Keras framework
 Use model.predict to classify sudoku's digit images into classes. We get an array of digits and results.
 Data sets: http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/
 
 [digit classification](https://github.com/murtazahassan/Digits-Classification)
+* Data augmentation with imagedatagenerator (keras)
 
 3.Apply Algorithm to solve sudoku
 * The Algorithm base on Constraint Propagation algorithm and Search algorithm to solve the sudoku problem. It is faster than the backtrack algorithm due to apply constraint and then search by priority.
